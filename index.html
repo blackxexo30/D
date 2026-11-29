@@ -1,7 +1,49 @@
 <!DOCTYPE html>
 <html>
-    <!--andrea zalasar bodega fuera de loncoche por omil
-    --><head> 
+    <!--
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        -->
+    <head> 
         <meta http-equiv="content-type" content="text/html; charset=utf-8" />
         <title>DOMOELECGAM</title>
         <head>
@@ -101,7 +143,7 @@
                 function l(){
                     var u = document.getElementById('u').value;
                     var p = document.getElementById('p').value;
-                    var noticia1 = "NOTICIERO: 11:31 | hoy se realiza la feria del libro presencial!";
+                    var noticia1 = "29/11/26 | 19:43 |: recuerde usar el chat (las personas que aún no poseen chat, pronto se les agregará!";
                     //var noticia1 = "";
                     
                     switch(u){
@@ -153,6 +195,7 @@
                                         document.getElementById('a_idjdlsdlud_e').style.display="none";
                                         document.getElementById('a_idjdlsdlud_i1').style.display="none";
                                         document.getElementById('a_idjdlsdlud_i2').style.display="none";
+                                        document.getElementById('a_idjdlsdlud_bdd1').style.display="none";
                                         document.getElementById('a_iem_e').style.display="none";
                                         document.getElementById('a_iem_i1').style.display="none";
                                         document.getElementById('a_fo_e').style.display="none";
@@ -1067,12 +1110,14 @@
                         document.getElementById('idjdlsdlud').style.display="block";
                         document.getElementById('a_').style.display="none";
                         document.getElementById('a_idjdlsdlud').style.display="block";
+                        document.getElementById('h1_a').style.display="none";
                         
                     }
                     function idjdlsdludOff(){
                         document.getElementById('idjdlsdlud').style.display="none";
                         document.getElementById('a_').style.display="block";
                         document.getElementById('a_idjdlsdlud').style.display="none";
+                        document.getElementById('h1_a').style.display="block";
                         
                     }
                     function a_idjdlsdlud_e(){
@@ -1093,30 +1138,68 @@
                     function a_idjdlsdlud_i2Off(){
                         document.getElementById('a_idjdlsdlud_i2').style.display="none";
                     }
+                    function a_idjdlsdlud_bdd1(){
+                        document.getElementById('a_idjdlsdlud_bdd1').style.display="block";
+                    }
+                    function a_idjdlsdlud_bdd1Off(){
+                        document.getElementById('a_idjdlsdlud_bdd1').style.display="none";
+                    }
                     var sud = true;
                             //antiguo testamento
                             if(sud){
-                                
-                                function at_on(){
-                                    document.getElementById('at').style.display="block";
+                                //
+                                if(sud){
+                                    
+                                    function at_on(){
+                                        document.getElementById('at').style.display="block";
+                                    }
+                                    
+                                    function at_off(){
+                                        document.getElementById('at').style.display="none";
+                                    }
                                 }
-                                
-                                function at_off(){
-                                    document.getElementById('at').style.display="none";
+                                //Jeremias
+                                if(sud){
+                                    
+                                    function at_j_on(){
+                                        document.getElementById('at_j').style.display="block";
+                                    }
+                                    
+                                    function at_j_off(){
+                                        document.getElementById('at_j').style.display="none";
+                                    }
+                                    
                                 }
-                                
                             }
                             //nuevo testamento
                             if(sud){
-                                
-                                function nt_on(){
-                                    document.getElementById('nt').style.display="block";
+                                //
+                                if(sud){
+                                    function nt_on(){
+                                        document.getElementById('nt').style.display="block";
+                                    }
+                                    function nt_off(){
+                                        document.getElementById('nt').style.display="none";
+                                    }
                                 }
-                                
-                                function nt_off(){
-                                    document.getElementById('nt').style.display="none";
+                                //Mateo
+                                if(sud){
+                                    function nt_m_on(){
+                                        document.getElementById('nt_m').style.display="block";
+                                    }
+                                    function nt_m_off(){
+                                        document.getElementById('nt_m').style.display="none";
+                                    }
                                 }
-                                
+                                //Juan
+                                if(sud){
+                                    function nt_j_on(){
+                                        document.getElementById('nt_j').style.display="block";
+                                    }
+                                    function nt_j_off(){
+                                        document.getElementById('nt_j').style.display="none";
+                                    }
+                                }
                             }
                             //libro de mormón
                             if(sud){
@@ -1473,10 +1556,13 @@
                         <nav id="a_idjdlsdlud" class="p">
                             <button onclick="a_idjdlsdlud_e();">enlaces</button>
                             <button onclick="a_idjdlsdlud_eOff();">X</button>
-                            <button onclick="a_idjdlsdlud_i1();">bdd</button>
+                            <button onclick="a_idjdlsdlud_i1();">notas</button>
                             <button onclick="a_idjdlsdlud_i1Off();">X</button>
                             <button onclick="a_idjdlsdlud_i2();">biblioteca sud</button>
                             <button onclick="a_idjdlsdlud_i2Off();">X</button>
+                            <button onclick="a_idjdlsdlud_bdd1();">bdd</button>
+                            <button onclick="a_idjdlsdlud_bdd1Off();">X</button>
+                            
                         </nav>
                         <nav id="a_iem" class="p">
                             <button onclick="a_iem_e();">enlaces</button>
@@ -1602,7 +1688,8 @@
                         <!--
                             certificado  declaracion jurada 
                             de cesantia notaria
-                            
+                                    bne/omilLoncoche/adm/andrea zalasar/reclutamiento/bode
+        
                         -->
                     </div>
                     <div id="salud" class="p">
@@ -1703,7 +1790,8 @@
                         <nav id="p_tr_e">
                             <a href="https://open.spotify.com/playlist/0cY5xrTP8QiBTEezEDpnLg?si=gM0wDutOSI-eM94DGIqw7A&utm_source=copy-link&pi=VXxYMp_5T7SXQ" target="_blank"
                             >radio domoelecgam</a>
-                            
+                            <a href="https://youtube.com/playlist?list=PLT4EjNSI__i2odR-0GLCbfGR8OrhlznzJ&si=JVt5EYHtayAzL58g"
+                            target="_blank">cielo de octubre - pelicula</a>
                         </nav>
                         <div id="p_tr_i" class="i">
                             <iframe id="p_tr_i1" src=""
@@ -1742,7 +1830,7 @@
                     </div>
                 </div>
                 <div id="aprendizaje"class="domoelecgam">
-                    <h1>APRENDIZAJE<button onclick="aprendizajeOff();">X</button></h1>
+                    <h1 id="h1_a">APRENDIZAJE<button onclick="aprendizajeOff();">X</button></h1>
                     <div id="em" class="p">
                         <h1>EM <button onclick="emOff();">X</button></h1>
                         <nav id="a_em_e">
@@ -1910,7 +1998,7 @@
                         </div>
                     </div>
                     <div id="idjdlsdlud" class="p">
-                        <h1>IDJDLSDLUD <button onclick="idjdlsdludOff();">X</button></h1>
+                        <h1 id="h1_a_idjdlsdlud">IDJDLSDLUD <button onclick="idjdlsdludOff();">X</button></h1>
                         <nav id="a_idjdlsdlud_e">
                             <a id="idjdlsdlud_nav_enlace_btn1" href="https://1drv.ms/x/c/859092611fbe5986/IQDhOGz75CIhTZJ9_5mggUxbAU9YgJ7b6FI0uPd-a0X3JUM?e=7iShdG" target="_blank">bdd IDJDLSDLUD</a>
                             <a id="idjdlsdlud_nav_enlace_btn2" href="https://1drv.ms/w/c/859092611fbe5986/IQAkk38ynKBlSo2AVFpIIZSiAVs8zJfdSAOB4VjqL6Ux440" target="_blank">cuaderno IDJDLSDUD</a>
@@ -1957,71 +2045,71 @@
                             <iframe id="a_idjdlsdlud_i2" src="https://www.churchofjesuschrist.org/study?lang=spa"
                                 scrolling="yes">{}</iframe>
                         </div>
-                        <div>
-                                    <!--Bibloteca-->
-                                    <ul>Bibloteca
-                                        <!--antiguo testamento--> 
-                                        <li>Antiguo Testamento
-                                            <button onclick="at_on();"> + </button>
-                                            <button onclick="at_off();"> - </button>
-                                            
-                                            <ul id="at" style="display:none">
-                                                
-                                                <li>Jeremias:
-                                                    
-                                                    <ul>
-                                                                <li>1:5 <a href="https://www.churchofjesuschrist.org/study/scriptures/ot/jer/1?lang=spa&id=p5#p5" target="_blank">
-                                                                    Antes que te formase en el vientre</a>
-                                                                </li>
-                                                    </ul>
+                        <div id="a_idjdlsdlud_bdd1">
+                            <!--Bibloteca-->
+                            <ul>Bibloteca
+                                <!--antiguo testamento--> 
+                                <li>Antiguo Testamento
+                                    <button onclick="at_on();"> + </button>
+                                    <button onclick="at_off();"> - </button>
+                                    <ul id="at" style="display:none">
+                                        <li>Jeremias:
+                                            <button onclick="at_j_on();"> + </button>
+                                            <button onclick="at_j_off();"> - </button>
+                                            <ul id="at_j"style="display:none">
+                                                <li>1:5 <a href="https://www.churchofjesuschrist.org/study/scriptures/ot/jer/1?lang=spa&id=p5#p5" target="_blank">
+                                                    Antes que te formase en el vientre</a>
                                                 </li>
                                             </ul>
                                         </li>
-                                        <!--nuevo testamento--> 
-                                        <li>Nuevo Testamento
-                                            <button onclick="nt_on();"> + </button>
-                                            <button onclick="nt_off();"> - </button>
-                                            
-                                            <ul id="nt" style="display:none">
-                                                
-                                                <li>Mateo:
-                                                    
-                                                    <ul>
-                                                                <li>3 <a href="https://www.churchofjesuschrist.org/study/scriptures/nt/matt/3?lang=spa" target="_blank">
-                                                                    Jesucristo es bautizado</a>
-                                                                </li>
-                                                                <li>2 <a href="https://www.churchofjesuschrist.org/study/scriptures/nt/mark/2?lang=spa" target="_blank">
-                                                                    Jesucristo perdona los pecados</a>
-                                                                </li>
-                                                                
-                                                                <li>5 <a href="https://www.churchofjesuschrist.org/study/scriptures/nt/mark/5?lang=spa" target="_blank">
-                                                                    Jesucristo expulsa una legi&oacute;n 
-                                                                    de demonios</a>
-                                                                </li>
-                                                    </ul>
+                                    </ul>
+                                </li>
+                                <!--nuevo testamento--> 
+                                <li>Nuevo Testamento
+                                    <button onclick="nt_on();"> + </button>
+                                    <button onclick="nt_off();"> - </button>
+                                    <ul id="nt" style="display:none">
+                                        <li>Mateo:
+                                            <button onclick="nt_m_on();"> + </button>
+                                            <button onclick="nt_m_off();"> - </button>
+                                            <ul id="nt_m" style="display:none;">
+                                                <li>3 <a href="https://www.churchofjesuschrist.org/study/scriptures/nt/matt/3?lang=spa" target="_blank">
+                                                    Jesucristo es bautizado</a>
                                                 </li>
-                                                <li>Juan
-                                                    <ul>
-                                                                <li>3 <a href="https://www.churchofjesuschrist.org/study/scriptures/nt/john/3?lang=spa&id=p16#p16" target="_blank">
-                                                                    Expiaci&oacute;n de Jesucristo</a>
-                                                                </li>
-                                                                
-                                                                <li>13 <a href="https://www.churchofjesuschrist.org/study/scriptures/nt/john/13?lang=spa&id=p34#p34" target="_blank">
-                                                                    Amaos los unos a los otros como yo os he amado</a>
-                                                                </li>
-                                                                <li>17 <a href="https://www.churchofjesuschrist.org/study/scriptures/nt/john/17?lang=spa" target="_blank">
-                                                                    Jesucristo ofrece la gran Oraci&oacute;n 
-                                                                    intercesora</a>
-                                                                </li>
-                                                    </ul>
+                                                <li>2 <a href="https://www.churchofjesuschrist.org/study/scriptures/nt/mark/2?lang=spa" target="_blank">
+                                                    Jesucristo perdona los pecados</a>
                                                 </li>
-                                                <li>Galatas
-                                                    <ul>
-                                                                <li>5:22-23 <a href="https://www.churchofjesuschrist.org/study/scriptures/nt/gal/5?lang=spa&id=p22-p23#p22" target="_blank">
-                                                                    El fruto del Esp&iacute;ritu</a>
-                                                                </li>
-                                                    </ul>
+                                                <li>5 <a href="https://www.churchofjesuschrist.org/study/scriptures/nt/mark/5?lang=spa" target="_blank">
+                                                    Jesucristo expulsa una legi&oacute;n 
+                                                    de demonios</a>
                                                 </li>
+                                            </ul>
+                                        </li>
+                                        <li>Juan
+                                            <button onclick="nt_j_on();"> + </button>
+                                            <button onclick="nt_j_off();"> - </button>
+                                            <ul id="nt_j" style="display:none;">
+                                                <li>3 <a href="https://www.churchofjesuschrist.org/study/scriptures/nt/john/3?lang=spa&id=p16#p16" target="_blank">
+                                                    Expiaci&oacute;n de Jesucristo</a>
+                                                </li>
+                                                <li>13 <a href="https://www.churchofjesuschrist.org/study/scriptures/nt/john/13?lang=spa&id=p34#p34" target="_blank">
+                                                     Amaos los unos a los otros como yo os he amado</a>
+                                                </li>
+                                                <li>17 <a href="https://www.churchofjesuschrist.org/study/scriptures/nt/john/17?lang=spa" target="_blank">
+                                                    Jesucristo ofrece la gran Oraci&oacute;n 
+                                                    intercesora</a>
+                                                </li>
+                                            </ul>
+                                        </li>
+                                        <li>Galatas
+                                            <button onclick="nt_g_on();"> + </button>
+                                            <button onclick="nt_g_off();"> - </button>
+                                            <ul id="nt_g" style="display:none;">
+                                                <li>5:22-23 <a href="https://www.churchofjesuschrist.org/study/scriptures/nt/gal/5?lang=spa&id=p22-p23#p22" target="_blank">
+                                                    El fruto del Esp&iacute;ritu</a>
+                                                </li>
+                                            </ul>
+                                        </li>
                                                 <li>Hebreos
                                                     <ul>
                                                                 <li>12:9 <a href="https://www.churchofjesuschrist.org/study/scriptures/nt/heb/12?lang=spa&id=p9#p9" target="_blank">
@@ -2441,9 +2529,11 @@
                                                 </li>
                                             </ul>
                                         </li>
-                                    </ul>
-                                    <!--ingles-->
-                                    <!--
+                                        <!--Sacerdocio--> 
+                                        <li>Ingles</li>
+                            </ul>
+                            <!--ingles-->
+                            <!--
                                     hola -> hi,hello
                                         como estas -> how are you?
                                         bien -> good
@@ -2488,6 +2578,41 @@
                                          -> nefi padre de nefi
                                     -->
                         </div>
+                        <!--
+                            templo
+                                docPersonales 
+                                nombre de nuestros antepasados
+                            
+                            
+                            espitiru santo
+                                1 corintios 12:3
+                                
+                            templo 
+                                Targeta recomendacion
+                                    fecha:24-11-26.
+                                Documentos personales
+                                antepasados
+                                    encargados
+                                        hermana elizabeth beaz.
+                                        alimentacion para dos dias
+                                        medicamentos
+                                        ropa para:
+                                            2 dias.
+                                ordenanzas
+                                    ceremonias 
+                                        bautusmo vicario
+                                             (antepasados).
+                                        investidura
+                                            5 convenios.
+                                    comprar ropa
+                                        centro de servicio de distribución.
+                                        Préstamos.
+                                
+                            
+                            
+                            
+                            
+                        -->
                     </div>
                     <div id="iem" class="p">
                         <h1>IEM <button onclick="iemOff();">X</button></h1>
@@ -2555,13 +2680,13 @@
         </main>
         <main id="m2" class="main">
             <h1>DETMAP</h1>
+            <h2>BTC = 23</h2>
             <div class="gam">
                 <nav>
                     <input type="text" id="chat2" value="" placeholder="escriba aquí!"/>
                     <button onclick="chat2();">GAM</button>
                 </nav>
             </div>
-            <p id="noticiam2"></p>
             <nav>
                 <a href="https://1drv.ms/f/c/859092611fbe5986/IgCKd7Y7RNXwTovyNFYJxxjwAWhqeUkjSzSd013D2MC2EvE" target="_blank"
                 >Subir</a>
@@ -2579,12 +2704,14 @@
                 >(juego)realidadVirtual craft</a>
                 <a id="juego_nav_enlace_btn2" href="https://blackxexo30.wixsite.com/website-5" target="_blank"
                 >(juego)realidadVirtual .gt .av</a>
-                
+                <a href="https://youtube.com/playlist?list=PLT4EjNSI__i2odR-0GLCbfGR8OrhlznzJ&si=JVt5EYHtayAzL58g"
+                target="_blank">cielo de octubre - pelicula</a>
             </nav>
             <nav>
                 
                 <button onclick="lOff();">Cerrar sesi&oacute;n</button>
             </nav>
+            <p id="noticiam2"></p>
         </main>
         <main id="m3" class="main">
             <h1>Kota</h1>
@@ -2610,7 +2737,8 @@
                 >(juego)realidadVirtual craft</a>
                 <a id="juego_nav_enlace_btn2" href="https://blackxexo30.wixsite.com/website-5" target="_blank"
                 >(juego)realidadVirtual .gt .av</a>
-                
+                <a href="https://youtube.com/playlist?list=PLT4EjNSI__i2odR-0GLCbfGR8OrhlznzJ&si=JVt5EYHtayAzL58g"
+                target="_blank">cielo de octubre - pelicula</a>
             </nav>
             <img src="https://gifdb.com/images/high/flashing-close-up-venom-face-zc8jfc7oau2hpk0r.gif" 
             width="100%"height="50%"/>
@@ -2661,20 +2789,6 @@
                 <iframe id="p_pl_i1" src="https://calendar.google.com/calendar/embed?src=939ae17974b603fb17871e697be998ff769329c14f756ed5e72ce943788a4f34%40group.calendar.google.com&ctz=America%2FSantiago"
                     frameborder="0" scrolling="yes"></iframe>
             </div>
-            <p>Hola Scarlet en esta sesion que te compartí yo te 
-                compartire cosas que tengo para ayudarte digitalmente en lo que necesites 
-                si hay algo que no te gusta como colores, diseños, etc. me lo dices 
-                y te personalizo tu sesion.
-            </p>
-            <p>Te comparti informe para que escribas lo que quieras y yo igual puedo entrar por si 
-                necesitas imprimir algo lo subes alli y si no tienes tiempo 
-                para imprimir me avisas y yo imprimo por ti lo que me dejes guardado en el informe (obviamente tu pagas la 
-                impresion jajaja yo imprimo siesque no tienes tiempo tu como tu secretario jajaja.
-            </p>
-            <p>el boton <u>"bbd(excel)</u>es similar pero exclusivo para calculos matematicos que no entiendas 
-                me los escribes dentro del excel y yo los resuelvo por ti!
-                
-            </p>
             <p id="noticiam5"></p>
         </main>
         <main id="m6" class="main">
@@ -2697,20 +2811,6 @@
                 <iframe id="p_pl_i1" src="https://calendar.google.com/calendar/embed?src=939ae17974b603fb17871e697be998ff769329c14f756ed5e72ce943788a4f34%40group.calendar.google.com&ctz=America%2FSantiago"
                     frameborder="0" scrolling="yes"></iframe>
             </div>
-            <p>El boton que dice <u>electricidad cuaderno kolping villarrica</u>
-                te lo comparto, contiene 9 paginas (cada una es una imagen) 
-                necesito que veas las p&aacute;ginas y hagas los calculos necesarios 
-                de mi cuaderno y tus conocimie tos en el excel 
-                que te deje mas arriba en el boton <u>"bdd(excel)"</u> 
-                si ocupas ese excel y veo tu avanse yo puedo enviarte mejorado el excel para automatizarlo 
-                porque igual se programar excel con formulas lógicas de programación.
-            </p>
-            <p>
-                solo con escribir las formulas que estan en mi cuaderno (cualquier calculo) me sirve en ese 
-                excel que te deje de bdd.
-                
-                
-            </p>
             <p id="noticiam6"></p>
         </main>
         <main id="m7" class="main">
