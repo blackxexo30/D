@@ -52,6 +52,8 @@
                 body{background-color: black;color: chartreuse;}
                 main{position:fixed;background-color: darkblue;color: yellow;border: 1px solid aqua;width:98%;height:98%;left:0;}
                 .main{display:none;}
+                ul{background-color:orange;color:black;}
+                li{background-color:green;color:aqua;}
             </style>
             <style type="text/css" media="all">
                 #m0>h1{text-align:center;background-color:blue;color:white;margin:3%;padding:3%;}
@@ -1113,6 +1115,76 @@
                         document.getElementById('a_iedmdi_i1').style.display="none";
                     }
                 </script>
+                <head>
+                    <script type="text/javascript" charset="utf-8">
+                        function iedmdi_archs_on(){
+                            document.getElementById('iedmdi_archs').style.display="block";
+                        }
+                        function iedmdi_archs_off(){
+                            document.getElementById('iedmdi_archs').style.display="none";
+                        }
+                        function iedmdi_arch_on(){
+                            document.getElementById('iedmdi_archPDF1').style.display="block";
+                        }
+                        function iedmdi_arch_off(){
+                            document.getElementById('iedmdi_archPDF1').style.display="none";
+                        }
+                        function iedmdi_arch2_on(){
+                            document.getElementById('iedmdi_archPDF2').style.display="block";
+                        }
+                        function iedmdi_arch2_off(){
+                            document.getElementById('iedmdi_archPDF2').style.display="none";
+                        }
+                        function iedmdi_arch3_on(){
+                            document.getElementById('iedmdi_archPDF3').style.display="block";
+                        }
+                        function iedmdi_arch3_off(){
+                            document.getElementById('iedmdi_archPDF3').style.display="none";
+                        }
+                        function iedmdi_arch4_on(){
+                            document.getElementById('iedmdi_archPDF4').style.display="block";
+                        }
+                        function iedmdi_arch4_off(){
+                            document.getElementById('iedmdi_archPDF4').style.display="none";
+                        }
+                        function iedmdi_arch5_on(){
+                            document.getElementById('iedmdi_archPDF5').style.display="block";
+                        }
+                        function iedmdi_arch5_off(){
+                            document.getElementById('iedmdi_archPDF5').style.display="none";
+                        }
+                        function iedmdi_arch6_on(){
+                            document.getElementById('iedmdi_archPDF6').style.display="block";
+                        }
+                        function iedmdi_arch6_off(){
+                            document.getElementById('iedmdi_archPDF6').style.display="none";
+                        }
+                        function iedmdi_arch7_on(){
+                            document.getElementById('iedmdi_archPDF7').style.display="block";
+                        }
+                        function iedmdi_arch7_off(){
+                            document.getElementById('iedmdi_archPDF7').style.display="none";
+                        }
+                        function iedmdi_arch8_on(){
+                            document.getElementById('iedmdi_archPDF8').style.display="block";
+                        }
+                        function iedmdi_arch8_off(){
+                            document.getElementById('iedmdi_archPDF8').style.display="none";
+                        }
+                        function iedmdi_archIMG1_on(){
+                            document.getElementById('iedmdi_archIMG1').style.display="block";
+                        }
+                        function iedmdi_archIMG1_off(){
+                            document.getElementById('iedmdi_archIMG1').style.display="none";
+                        }
+                        function iedmdi_archIMG2_on(){
+                            document.getElementById('iedmdi_archIMG2').style.display="block";
+                        }
+                        function iedmdi_archIMF2_off(){
+                            document.getElementById('iedmdi_archIMG2').style.display="none";
+                        }
+                    </script>
+                </head>
                 <script>
                     function idjdlsdlud(){
                         document.getElementById('idjdlsdlud').style.display="block";
@@ -2004,25 +2076,103 @@
                                 frameborder="0" scrolling="yes"></iframe>
                             
                         </div>
-                        <div id="a_iedmdi_v" class="i">
-                            <ul>IEDMDI
-                                <li>CÁLCULOS
-                                    <ul>ARCHIVOS
-                                        <li>PDF
-                                            <ul>1
-                                                <li>4 P&Aacute;GINAS.
-                                                    <ul>VALOR
-                                                        <li>
-                                                            $2.500;
-                                                        </li>
-                                                    </ul>
-                                                </li>
-                                            </ul>
-                                        </li>
+                        <!--<div id="a_iedmdi_v" class="i">
+                            <nav>
+                                <button onclick="iedmdi_archs_on();"> C&Aacute;LCULOS </button>
+                                <button onclick="iedmdi_archs_off();"> - </button>
+                                
+                            </nav>
+                            <ul id="iedmdi_archs" style="display:none;">PDF
+                                <li>PDF 1:
+                                    <button onclick="iedmdi_arch_on();"> + </button>
+                                    <button onclick="iedmdi_arch_off();"> - </button>
+                                    <ul id="iedmdi_archPDF1" style="display:none;">
+                                        <li>4 p&aacute;ginas.</li>
+                                        <li>$2.500</li>
+                                    </ul>
+                                    
+                                </li>
+                                <li>PDF 2:
+                                    <button onclick="iedmdi_arch2_on();"> + </button>
+                                    <button onclick="iedmdi_arch2_off();"> - </button>
+                                    <ul id="iedmdi_archPDF2" style="display:none;">
+                                        <li>1 p&aacute;ginas.</li>
+                                        <li>$2.500</li>
+                                    </ul>
+                                    
+                                </li>
+                                <li>PDF 3:
+                                    <button onclick="iedmdi_arch3_on();"> + </button>
+                                    <button onclick="iedmdi_arch3_off();"> - </button>
+                                    <ul id="iedmdi_archPDF3" style="display:none;">
+                                        <li>3 p&aacute;ginas.</li>
+                                        <li>$2.500</li>
+                                    </ul>
+                                    
+                                </li>
+                                <li>PDF 4:
+                                    <button onclick="iedmdi_arch4_on();"> + </button>
+                                    <button onclick="iedmdi_arch4_off();"> - </button>
+                                    <ul id="iedmdi_archPDF4" style="display:none;">
+                                        <li>2 p&aacute;ginas.</li>
+                                        <li>$2.500</li>
+                                    </ul>
+                                    
+                                </li>
+                                <li>PDF 5:
+                                    <button onclick="iedmdi_arch5_on();"> + </button>
+                                    <button onclick="iedmdi_arch5_off();"> - </button>
+                                    <ul id="iedmdi_archPDF5" style="display:none;">
+                                        <li>1 p&aacute;ginas.</li>
+                                        <li>$2.500</li>
+                                    </ul>
+                                    
+                                </li>
+                                <li>PDF 6:
+                                    <button onclick="iedmdi_arch6_on();"> + </button>
+                                    <button onclick="iedmdi_arch6_off();"> - </button>
+                                    <ul id="iedmdi_archPDF6" style="display:none;">
+                                        <li>1 p&aacute;ginas.</li>
+                                        <li>$2.500</li>
+                                    </ul>
+                                    
+                                </li>
+                                <li>PDF 7:
+                                    <button onclick="iedmdi_arch7_on();"> + </button>
+                                    <button onclick="iedmdi_arch7_off();"> - </button>
+                                    <ul id="iedmdi_archPDF7" style="display:none;">
+                                        <li>1 p&aacute;ginas.</li>
+                                        <li>$2.500</li>
+                                    </ul>
+                                    
+                                </li>
+                                <li>PDF 8:
+                                    <button onclick="iedmdi_arch8_on();"> + </button>
+                                    <button onclick="iedmdi_arch8_off();"> - </button>
+                                    <ul id="iedmdi_archPDF8" style="display:none;">
+                                        <li>2 p&aacute;ginas.</li>
+                                        <li>$2.500</li>
+                                    </ul>
+                                    
+                                </li>
+                            </ul>
+                            <ul id="iedmdi_archsIMG" style="display:none;">PDF
+                                <li>IMA&Gacute;EN 1:
+                                    <button onclick="iedmdi_archIMG_on();"> + </button>
+                                    <button onclick="iedmdi_archIMG1_off();"> - </button>
+                                    <ul id="iedmdi_archIMG1" style="display:none;">
+                                        <li>$1.000</li>
+                                    </ul>
+                                </li>
+                                <li>IMA&Gacute;EN 2:
+                                    <button onclick="iedmdi_archIMG2_on();"> + </button>
+                                    <button onclick="iedmdi_archIMF2_off();"> - </button>
+                                    <ul id="iedmdi_archIMG2" style="display:none;">
+                                        <li>$1.000</li>
                                     </ul>
                                 </li>
                             </ul>
-                        </div>
+                        </div>-->
                     </div>
                     <div id="idjdlsdlud" class="p">
                         <h1 id="h1_a_idjdlsdlud">IDJDLSDLUD <button onclick="idjdlsdludOff();">X</button></h1>
@@ -2848,22 +2998,84 @@
         </main>
         <main id="m9" class="main">
             <h1>IEDMDI:</h1>
-            <div id="a_iedmdi_v" class="i">
-                            <ul>IEDMDI
-                                <li>CÁLCULOS
-                                    <ul>ARCHIVOS
-                                        <li>PDF
-                                            <ul>1
-                                                <li>4 P&Aacute;GINAS.
-                                                    <ul>VALOR
-                                                        <li>
-                                                            $2.500;
-                                                        </li>
-                                                    </ul>
-                                                </li>
-                                            </ul>
-                                        </li>
+                        <div id="a_iedmdi_v" class="i">
+                            <nav>
+                                <button onclick="iedmdi_archs_on();"> C&Aacute;LCULOS </button>
+                                <button onclick="iedmdi_archs_off();"> - </button>
+                                
+                            </nav>
+                            <ul id="iedmdi_archs">PDF
+                                <li>PDF 1:
+                                    <button onclick="iedmdi_arch_on();"> + </button>
+                                    <button onclick="iedmdi_arch_off();"> - </button>
+                                    <ul id="iedmdi_archPDF1" style="display:none;">
+                                        <li>4 p&aacute;ginas.</li>
+                                        <li>$2.500</li>
                                     </ul>
+                                    
+                                </li>
+                                <li>PDF 2:
+                                    <button onclick="iedmdi_arch2_on();"> + </button>
+                                    <button onclick="iedmdi_arch2_off();"> - </button>
+                                    <ul id="iedmdi_archPDF2" style="display:none;">
+                                        <li>1 p&aacute;ginas.</li>
+                                        <li>$2.500</li>
+                                    </ul>
+                                    
+                                </li>
+                                <li>PDF 3:
+                                    <button onclick="iedmdi_arch3_on();"> + </button>
+                                    <button onclick="iedmdi_arch3_off();"> - </button>
+                                    <ul id="iedmdi_archPDF3" style="display:none;">
+                                        <li>3 p&aacute;ginas.</li>
+                                        <li>$2.500</li>
+                                    </ul>
+                                    
+                                </li>
+                                <li>PDF 4:
+                                    <button onclick="iedmdi_arch4_on();"> + </button>
+                                    <button onclick="iedmdi_arch4_off();"> - </button>
+                                    <ul id="iedmdi_archPDF4" style="display:none;">
+                                        <li>2 p&aacute;ginas.</li>
+                                        <li>$2.500</li>
+                                    </ul>
+                                    
+                                </li>
+                                <li>PDF 5:
+                                    <button onclick="iedmdi_arch5_on();"> + </button>
+                                    <button onclick="iedmdi_arch5_off();"> - </button>
+                                    <ul id="iedmdi_archPDF5" style="display:none;">
+                                        <li>1 p&aacute;ginas.</li>
+                                        <li>$2.500</li>
+                                    </ul>
+                                    
+                                </li>
+                                <li>PDF 6:
+                                    <button onclick="iedmdi_arch6_on();"> + </button>
+                                    <button onclick="iedmdi_arch6_off();"> - </button>
+                                    <ul id="iedmdi_archPDF6" style="display:none;">
+                                        <li>1 p&aacute;ginas.</li>
+                                        <li>$2.500</li>
+                                    </ul>
+                                    
+                                </li>
+                                <li>PDF 7:
+                                    <button onclick="iedmdi_arch7_on();"> + </button>
+                                    <button onclick="iedmdi_arch7_off();"> - </button>
+                                    <ul id="iedmdi_archPDF7" style="display:none;">
+                                        <li>1 p&aacute;ginas.</li>
+                                        <li>$2.500</li>
+                                    </ul>
+                                    
+                                </li>
+                                <li>PDF 8:
+                                    <button onclick="iedmdi_arch8_on();"> + </button>
+                                    <button onclick="iedmdi_arch8_off();"> - </button>
+                                    <ul id="iedmdi_archPDF8" style="display:none;">
+                                        <li>2 p&aacute;ginas.</li>
+                                        <li>$2.500</li>
+                                    </ul>
+                                    
                                 </li>
                             </ul>
                         </div>
