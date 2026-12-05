@@ -16,8 +16,6 @@
         
         
         
-        yasna raipan rocha 
-        
         
         
         
@@ -111,6 +109,10 @@
                             #m6>h1{background-color:darkblue;color:yellow;text-align:center;}
                             #m6>nav{background-color:blue;color:white;margin:1%;padding:1%;}
                             #m6>nav>a{background-color:aqua;color:black;}
+                            #m11{background-color:black;color:chartreuse;text-align:center;}
+                            #m11>h1{background-color:darkblue;color:yellow;text-align:center;}
+                            #m11>nav{background-color:blue;color:white;margin:1%;padding:1%;}
+                            #m11>nav>a{background-color:aqua;color:black;}
                         
                     #asideR2{width:10%;height:71%;top:14%;left:88.4%;}
                     #asideL3{width:10%;height:10%;top:87%;left:3.4%;}
@@ -123,7 +125,7 @@
                 function l(){
                     var u = document.getElementById('u').value;
                     var p = document.getElementById('p').value;
-                    var noticia1 = "29/11/26 | 19:43 |: recuerde usar el chat (las personas que aún no poseen chat, pronto se les agregará!";
+                    var noticia1 = "NOTICIA: Actualizaión de DOMOELECGAM en proceso";
                     //var noticia1 = "";
                     
                     switch(u){
@@ -274,6 +276,8 @@
                                 case "ansay":
                                     document.getElementById('m0').style.display="none";
                                     document.getElementById('m11').style.display="block";
+                                    document.getElementById('noticiam11').innerHTML=noticia1;
+                                    
                                     break;
                             }
                             break;
@@ -2916,7 +2920,7 @@
                 <button onclick="enlacesK_off();">-</button>
             </nav>
             <p id="noticiam3"></p>
-            <nav id="enlacesK" style="display:none;">
+            <nav id="enlacesK" style="display:block;">
                 <a href="https://1drv.ms/x/c/859092611fbe5986/IQCBxxSlm6sVRqpw_8mdA6oxAQZOfUzTEFkwc_d8ioWsy_c?e=wW63BO"
                     target="_blank">bddKOTA</a>
                 <a href="https://1drv.ms/f/c/859092611fbe5986/IgBXsH-7GNG0RpH8M4fG95h5AXZtMa7tJgmqLlu4Cae8aNM" 
@@ -3101,8 +3105,19 @@
         </main>
         <main id="m11" class="main">
             <h1>yasna</h1>
-            <p>            También subir fotos y que te las convierta pixel art
-        </p>
+            <nav>
+                <a href="https://1drv.ms/f/c/859092611fbe5986/IgDNVpG6tAxdS5SrI2oSnMKvAYHzjhhf5dbvG52C24Dvasc" 
+                target="_blank">Cofre</a>
+                <a href="https://play.google.com/store/apps/details?id=com.europosit.pixelcoloring" 
+                target="_blank">Pixel art</a>
+                <a href="https://play.google.com/store/apps/details?id=com.microsoft.office.onenote" 
+                target="_blank">One note (dibujar)</a>
+            </nav>
+            <p id="noticiam11"></p>
+            <nav>
+                
+                <button onclick="lOff();">Cerrar sesi&oacute;n</button>
+            </nav>
         </main>
         <main id="m12" class="main"></main>
         <main id="m13" class="main"></main>
