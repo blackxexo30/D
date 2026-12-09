@@ -1469,6 +1469,14 @@
         </head>
         <head>
             <script>
+                function enlacesDetmap_on(){
+                    document.getElementById('enlacesDetmap').style.display="block";
+                }
+                function enlacesDetmap_off(){
+                    document.getElementById('enlacesDetmap').style.display="none";
+                }
+            </script>
+            <script>
                 function enlacesK_on(){
                     document.getElementById('enlacesK').style.display="block";
                 }
@@ -2878,13 +2886,11 @@
         <main id="m2" class="main">
             <h1>DETMAP</h1>
             <h2>BTC = 18.000</h2>
-            <div class="gam">
-                <nav>
-                    <input type="text" id="chat2" value="" placeholder="escriba aquí!"/>
-                    <button onclick="chat2();">GAM</button>
-                </nav>
-            </div>
             <nav>
+                <button onclick="enlacesDetmap_on();">enlaces</button>
+                <button onclick="enlacesDetmap_off();">-</button>
+            </nav>
+            <nav id="enlacesDetmap" style="display:none;">
                 <a href="https://1drv.ms/f/c/859092611fbe5986/IgCKd7Y7RNXwTovyNFYJxxjwAWhqeUkjSzSd013D2MC2EvE" target="_blank"
                 >Subir</a>
                 <a href="https://1drv.ms/w/c/859092611fbe5986/IQBdqnHMbIPRQqsG-8_8hEFGAdsJ9D5OCVCbMAWZLCrDxE4?e=UcZ3Uc" target="_blank"
@@ -2913,13 +2919,6 @@
         <main id="m3" class="main">
             <h1>Kota</h1>
             <h2>BTC = 13.546</h2>
-            
-            <div class="gam">
-                <nav>
-                    <input type="text" id="chat3" value="" placeholder="escriba aquí!"/>
-                    <button onclick="chat3();">GAM</button>
-                </nav>
-            </div>
             <nav>
                 <button onclick="enlacesK_on();">enlaces</button>
                 <button onclick="enlacesK_off();">-</button>
