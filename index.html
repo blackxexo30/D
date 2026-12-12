@@ -288,6 +288,16 @@
                                     break;
                             }
                             break;
+                        case "crla":
+                            switch(p){
+                                case "alrak":
+                                    document.getElementById('m0').style.display="none";
+                                    document.getElementById('m14').style.display="block";
+                                    document.getElementById('noticiam14').innerHTML=noticia1;
+                                    
+                                    break;
+                            }
+                            break;
                     }
                 }
                 function lOff(){
@@ -2922,7 +2932,7 @@
         </main>
         <main id="m3" class="main">
             <h1>Kota</h1>
-            <h2>BTC = 31.070</h2>
+            <h2>BTC = 56.582,8</h2>
             <nav>
                 <button onclick="enlacesK_on();">enlaces</button>
                 <button onclick="enlacesK_off();">-</button>
@@ -3091,7 +3101,14 @@
                 target="_blank"></a>
             </nav>
         </main>
-        <main id="m14" class="main"></main>
+        <main id="m14" class="main">
+            <h1>Carla</h1>
+            <p id="noticiam14"></p>
+            <nav>
+                <a href=""
+                target="_blank">Fisiología del dolor, síntomas cardíacos, cefalea y biología celular.</a>
+            </nav>
+        </main>
         <main id="m15" class="main"></main>
         <main id="m16" class="main"></main>
         <main id="m17" class="main"></main>
